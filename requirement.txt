@@ -1,0 +1,8 @@
+torch>=2.0
+torchtext
+sacrebleu
+python-Levenshtein
+sentencepiece
+scikit-learn
+pandas
+numpy
